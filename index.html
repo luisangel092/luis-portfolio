@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Ángel Martínez | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #111827;
+            --accent-color: #3b82f6;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #1f2937;
+            padding-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--text-main);
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .location {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--text-main);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+        }
+
+        p, ul {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid #1f2937;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        .card h3 {
+            color: var(--text-main);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #1f2937;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- ENCABEZADO -->
+        <header>
+            <h1>Luis Ángel Martínez Pérez</h1>
+            <p>Editor de Video & Creador de Contenido Digital</p>
+            <div class="location">📍 Caracas, Venezuela</div>
+        </header>
+
+        <!-- SOBRE MÍ -->
+        <section>
+            <h2>Perfil Profesional</h2>
+            <div class="card">
+                <p>Creador de contenido y editor de video especializado en formatos verticales de alto impacto (TikTok, Instagram Reels y YouTube Shorts). Experto en la integración de subtítulos dinámicos, diseño de sonido profesional y herramientas de inteligencia artificial para maximizar la retención de audiencias y potenciar el crecimiento orgánico de marcas y creadores.</p>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section>
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Edición & Social Media</h3>
+                    <p>Cortes dinámicos, subtítulos estilo Hormozi, efectos visuales y optimización algorítmica.</p>
+                </div>
+                <div class="card">
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Uso avanzado de herramientas de IA para generación multimedia, diseño asistido y síntesis de voz.</p>
+                </div>
+                <div class="card">
+                    <h3>Estrategia Digital</h3>
+                    <p>Posicionamiento mediante hashtags estratégicos e identidad visual adaptada a cada nicho.</p>
+                </div>
+                <div class="card">
+                    <h3>Operativa & Logística</h3>
+                    <p>Sólida disciplina, organización, atención al detalle y gestión de proyectos previos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS Y EXPERIENCIA -->
+        <section>
+            <h2>Proyectos Destacados</h2>
+            <div class="card">
+                <h3>Edición de Contenido para Redes Sociales</h3>
+                <p>Desarrollo de estrategias visuales, títulos, subtítulos y branding para canales digitales en plataformas como TikTok e Instagram.</p>
+            </div>
+            <div class="card">
+                <h3>Proyectos Multimedia Interactivos</h3>
+                <p>Creación y diseño de páginas web interactivas con animaciones personalizadas y contadores de tiempo integrados mediante código (HTML/CSS/JavaScript).</p>
+            </div>
+            <div class="card">
+                <h3>Versatilidad de Nichos (Gaming, Vlogs & Comercial)</h3>
+                <p>Adaptación de estilos visuales desde montajes frenéticos para eSports hasta corrección de color cinemática y piezas promocionales orientadas a productos.</p>
+            </div>
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+            <p>&copy; 2026 Luis Ángel Martínez. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
